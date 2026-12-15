@@ -1,0 +1,23 @@
+{
+  "name": "citationproof",
+  "version": "2.0.0",
+  "description": "Deterministic citation verifier, DOI/retraction guard & GB/T 7714-2025 / APA 7 / IEEE formatter by ProofGuard QA (zero manuscript body upload).",
+  "bin": {
+    "citationproof": "./bin/citationproof.js"
+  },
+  "keywords": [
+    "citation",
+    "bibliography",
+    "doi",
+    "bibtex",
+    "gbt7714-2025",
+    "retraction",
+    "academic",
+    "verification"
+  ],
+  "homepage": "https://cite.proofguardqa.com",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
