@@ -1,6 +1,6 @@
 {
   "name": "citationproof",
-  "version": "2.0.0",
+  "version": "4.0.0",
   "description": "Deterministic citation verifier, DOI/retraction guard & GB/T 7714-2025 / APA 7 / IEEE formatter by ProofGuard QA (zero manuscript body upload).",
   "bin": {
     "citationproof": "./bin/citationproof.js"
