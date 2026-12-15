@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use CitationProof to verify bibliography integrity or teach reproducible research workflows, please cite it using this metadata."
+title: "CitationProof by ProofGuard QA"
+version: "4.0.0"
+date-released: "2026-12-15"
+url: "https://cite.proofguardqa.com/"
+repository-code: "https://github.com/caokun488-cpu/citationproof"
+license: "MIT"
+authors:
+  - name: "ProofGuard QA Studio"
+    email: "support@proofguardqa.com"
+keywords:
+  - citation-verification
+  - doi-validation
+  - retraction-check
+  - gbt7714-2025
+  - bibtex
+  - academic-integrity
